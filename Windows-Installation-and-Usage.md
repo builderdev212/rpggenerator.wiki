@@ -11,7 +11,7 @@ the installer, as it is what I've used.
 We need to install the mingw32-base and mingw32-gcc-c++ packages. To flag a package for installation, left-click  
 on the specified package and select `Mark for Installation` from the dropdown menu. Once you have both packages  
 selected it should like the screenshot below.  
-![Image of flagged items](https://github.com/builderdev212/rpggenerator/blob/main/chosen_section.png)  
+![Image of flagged items](https://github.com/builderdev212/rpggenerator/blob/main/wiki_images/chosen_section.png)  
 To install the selected items, select the installation dropdown menu at the top of the screen and choose the  
 `Apply Changes` option.  
 
